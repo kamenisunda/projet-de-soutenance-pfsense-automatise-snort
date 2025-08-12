@@ -1,0 +1,6 @@
+# Fichier .gitignore
+*.vmdk
+*.ova
+*.iso
+*.log
+*.tmp
